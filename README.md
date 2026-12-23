@@ -166,7 +166,7 @@ TEST_EXAMPLE_2=SECRET_VALUE_FOR_bdbb16bc-0b9b-472e-99fa-af4101309076
 
 ## Run Locally
 
-To build the Bitwarden sm-action locally, you will need to have [NodeJS](https://nodejs.org/en/download) and [Rust](https://www.rust-lang.org/tools/install) installed.
+To build the Bitwarden sm-action locally, you will need to have [NodeJS](https://nodejs.org/en/download) and [Rust](https://www.rust-lang.org/tools/install) installed. This repository uses [pnpm](https://pnpm.io) as its package manager, pinned via the `packageManager` field in `package.json`; install it by running `corepack enable` rather than installing pnpm globally.
 
 Set the required environment variables for the Action:
 
